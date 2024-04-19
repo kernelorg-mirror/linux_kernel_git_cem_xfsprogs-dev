@@ -16,11 +16,12 @@
 #include "xfs_alloc.h"
 #include "xfs_btree.h"
 #include "xfs_btree_staging.h"
-#include "xfs_bmap_btree.h"
+#include "xfs_quota_defs.h"
 #include "xfs_bmap.h"
 #include "xfs_trace.h"
 #include "xfs_rmap.h"
 #include "xfs_ag.h"
+#include "xfs_bmap_btree.h"
 
 static struct kmem_cache	*xfs_bmbt_cur_cache;
 
