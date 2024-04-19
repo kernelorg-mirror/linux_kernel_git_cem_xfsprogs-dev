@@ -296,7 +296,7 @@ list_sfdir(
 	unsigned int			i;
 	uint8_t				filetype;
 
-	sfp = (struct xfs_dir2_sf_hdr *)dp->i_df.if_u1.if_data;
+	sfp = (struct xfs_dir2_sf_hdr *)dp->i_df.if_data;
 
 	/* . and .. entries */
 	off = xfs_dir2_db_off_to_dataptr(geo, geo->datablk,
